@@ -1,0 +1,11 @@
+Purchase_Segment,Education,Customer_Count,Average_Income,Average_Spending
+"High-Frequency, High-Spending Customers",Master,165,68977.69,1176.92
+"High-Frequency, High-Spending Customers",PhD,260,68363.25,1139.96
+"High-Frequency, High-Spending Customers",Graduation,549,68860.78,1134.66
+"High-Frequency, High-Spending Customers","2n Cycle",81,68615.25,1062.96
+"High-Frequency, High-Spending Customers",Basic,1,34445.00,839.00
+"Low-Frequency, Low-Spending Customers",Master,205,40101.05,156.91
+"Low-Frequency, Low-Spending Customers",PhD,226,41891.05,134.52
+"Low-Frequency, Low-Spending Customers",Graduation,578,37314.91,130.97
+"Low-Frequency, Low-Spending Customers","2n Cycle",122,33351.29,120.45
+"Low-Frequency, Low-Spending Customers",Basic,53,20039.49,67.51

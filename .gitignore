@@ -1,0 +1,25 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local data exports
+notebooks/customer_segmentation_sql.csv
+notebooks/customer_segmentation_sql_fixed.csv
+
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
